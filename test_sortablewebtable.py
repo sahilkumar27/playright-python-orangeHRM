@@ -21,3 +21,7 @@ def test_sortablewebtable(page: Page):
         population_list.append(population)
 
     print("Actual Population List:", population_list)
+    expected_sorted_list = sorted(population_list)
+    assert population_list == expected_sorted_list
+
+# `pytest -s -k <method name>` --headed --> it will run the test_sortablewebtable function only. -s is used to see the print statements in the console.
